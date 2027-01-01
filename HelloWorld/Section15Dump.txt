@@ -1,0 +1,17 @@
+// Console.WriteLine("Hello, guys!");
+// Console.Write("Welcome to the C# programming world."); 
+// Console.WriteLine(" Let's learn together!");
+
+//vsCode
+
+// In VS Code, you can select everything and comment it out with two shortcuts:
+
+// Select all: Ctrl + A (Mac: Cmd + A)
+// Comment it out:
+// Line comment (// on every line): Ctrl + / (Mac: Cmd + /)
+// Block comment (/* ... */ around everything): Shift + Alt + A (Mac: Shift + Option + A)
+
+//15.Console App Template Old template was a lot clear 
+
+System.Console.WriteLine("Hello, guys!"); 
+Console.WriteLine(args[0]);
