@@ -23,13 +23,14 @@ namespace ModelMapping
      // var computerJson = File.ReadAllText("Computers.json");
       var computerSnakeJson = File.ReadAllText("ComputersSnake.json");
       Mapper mapper = new Mapper(new MapperConfiguration ((cfg) => {cfg.CreateMap<JSON.Model.ComputerSnake,Computer>()
-      .ForMember(destination => destination.ComputerId, options => options.MapFrom(source => source.ComputerId))
+      .ForMember(destination => destination.ComputerId, options => options.MapFrom(source => source.computer_id))
       .ForMember(destination => destination.Motherboard, options => options.MapFrom(source => source.motherboard))
-      .ForMember(destination => destination.HasWifi, options => options.MapFrom(source => source.hasWifi))
-      .ForMember(destination => destination.hasLTE, options => options.MapFrom(source => source.hasLTE))
-      .ForMember(destination => destination.releaseDate, options => options.MapFrom(source => source.releaseDate))
-      .ForMember(destination => destination.videoCard, options => options.MapFrom(source => source.videoCard))
-      //.ForMember(destination => destination.price, options => options.MapFrom(source => source.price))
+      .ForMember(destination => destination.HasWifi, options => options.MapFrom(source => source.has_wifi))
+      .ForMember(destination => destination.hasLTE, options => options.MapFrom(source => source.has_lte))
+      .ForMember(destination => destination.releaseDate, options => options.MapFrom(source => source.release_date))
+      .ForMember(destination => destination.videoCard, options => options.MapFrom(source => source.video_card))
+      .ForMember(destination => destination.Price, options => options.MapFrom(source => source.price))
+      .ForMember(destination => destination.CpuCores, options => options.MapFrom(source => source.cpu_cores))
       ;
 
       
