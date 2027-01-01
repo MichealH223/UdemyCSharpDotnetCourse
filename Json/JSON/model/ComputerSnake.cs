@@ -8,14 +8,14 @@ namespace JSON.Model
 {
     public class ComputerSnake : IComputerSnake
     {
-        public int ComputerId { get; set; }
+        public int computer_id { get; set; }
         public string motherboard { get; set; } = string.Empty;
-        public bool hasWifi { get; set; }
-        public bool hasLTE { get; set; }
-        public DateTime? releaseDate { get; set; }
-        public string videoCard { get; set; } = string.Empty;
-        public int cpuCores { get; set; }
-        public float price { get; set; }
+        public bool has_wifi { get; set; }
+        public bool has_lte { get; set; }
+        public DateTime? release_date { get; set; }
+        public string video_card { get; set; } = string.Empty;
+        public int cpu_cores { get; set; }
+        public decimal price { get; set; }
         
     }
 }

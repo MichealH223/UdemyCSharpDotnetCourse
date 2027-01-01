@@ -6,4 +6,6 @@ public interface IComputer
   bool hasLTE { get; set; } 
   DateTime? releaseDate { get; set; }
   string videoCard { get; set; }
+  int CpuCores { get; set; }
+  float Price { get; set; }
 }

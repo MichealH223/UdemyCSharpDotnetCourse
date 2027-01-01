@@ -7,14 +7,14 @@ namespace JSON.Interface
 {
     public interface IComputerSnake
     {
-        int ComputerId { get; set; }
+        int computer_id { get; set; }
         string motherboard { get; set; }
-        bool hasWifi { get; set; }
-        bool hasLTE { get; set; }
-        DateTime? releaseDate { get; set; }
-        string videoCard { get; set; }
-        int cpuCores { get; set; }
-        float price { get; set; }
+        bool has_wifi { get; set; }
+        bool has_lte { get; set; }
+        DateTime? release_date { get; set; }
+        string video_card { get; set; }
+        int cpu_cores { get; set; }
+        decimal price { get; set; }
       
     }
 }
