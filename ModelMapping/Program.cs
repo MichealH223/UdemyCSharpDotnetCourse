@@ -34,20 +34,25 @@ namespace ModelMapping
       ;
 
       
-      
-      }, NullLoggerFactory.Instance));
+       }, NullLoggerFactory.Instance));
       //IEnumerable<IComputer>? computersFromJson = Newtonsoft.Json.JsonConvert.DeserializeObject<IEnumerable<Computer>>(computerJson);
 
       IEnumerable<ComputerSnake>? ComputerSnakeObj = System.Text.Json.JsonSerializer.Deserialize<IEnumerable<ComputerSnake>>(computerSnakeJson);
       if (ComputerSnakeObj != null)
       {
         // Map each ComputerSnake to a new Computer object
-        IEnumerable<Computer> computerResult = mapper.Map<IEnumerable<Computer>>(ComputerSnakeObj);
-        foreach (var computer in computerResult)
-        {
-          Console.WriteLine($"ComputerId: {computer.ComputerId}, Motherboard: {computer.Motherboard}, HasWifi: {computer.HasWifi}, hasLTE: {computer.hasLTE}, releaseDate: {computer.releaseDate}, videoCard: {computer.videoCard}");
-        }
+        //IEnumerable<Computer> computerResult = mapper.Map<IEnumerable<Computer>>(ComputerSnakeObj);
+       Console.WriteLine("Automapper Count: " + ComputerSnakeObj.Count());
       }
+      //now that we have JsonPropertyAttrubute mapper is not needed for mapping JSON properties to C# properties only if you want to edit the mapping manually
+       
+       IEnumerable<Computer>? ComputerObjJsonPropertyMapping = System.Text.Json.JsonSerializer.Deserialize<IEnumerable<Computer>>(computerSnakeJson);
+       if (ComputerObjJsonPropertyMapping != null)
+       {
+           Console.WriteLine("Json Property Mapping:" + ComputerObjJsonPropertyMapping.Count());
+       }
+
+
 
       // if (computersFromJson != null)
       // {
