@@ -37,7 +37,7 @@ namespace HelloWorld
 
             // C# is statically typed, so you cannot change the type of a variable once it has been declared.   
 
-            //FOREACG  FOR LOOP VS FOREACH LOOP
+            //FOREACH  FOR LOOP VS FOREACH LOOP
             Loops loops = new Loops();
             Console.WriteLine("For loop vs Foreach loop");
             loops.ForLoopVsForeach();
